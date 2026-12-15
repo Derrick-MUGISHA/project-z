@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -27,6 +27,6 @@
     "tailwindcss": "^3.4.17",
     "typescript": "~5.6.2",
     "typescript-eslint": "^8.18.2",
-    "vite": "^6.0.5"
+    "vite": "^6.4.6"
   }
 }
